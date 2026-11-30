@@ -10,27 +10,29 @@ Graduate Software engineer and enthusiast graphics programmer.
   programming.<!-- assembly  --> 
 
 * Current work:
-  * [little os: Small x86 operating system](https://codeberg.org/oraqlle/little-os)
-  * [G.L.O.W. House Game (Live Game): Education Game Teaching Kids about Household Electrification](https://cd-glowhouse.netlify.app/)
-  * [Arcxel: Experimental Game Engine Testing Threading Architectures on Game Engine Workloads](https://github.com/oraqlle/arcxel)
-  * [The C++ Programming Language: online book teaching C++](https://oraqlle.github.io/cpp-book)
+  * [little os](https://codeberg.org/oraqlle/little-os): Small x86 operating system
+  * [diff GUI](https://codeberg.org/oraqlle/diff-gui): Simple and lightweight text diff GUI
+  * [G.L.O.W. House Game (Live Game)](https://cd-glowhouse.netlify.app/): Education Game Teaching Kids about Household Electrification
+  * [Arcxel](https://github.com/oraqlle/arcxel): Experimental Game Engine Testing Threading Architectures on Game Engine Workloads
+  * [retro-snake](https://codeberg.org/oraqlle/retro-snake): Classic snake game using Raylib
+  * [C++ Book](https://oraqlle.github.io/cpp-book): Online book on C++
   <!--* [Sapling Game Engine](https://codeberg.org/oraqlle/sapling-engine)-->
 
 * Noteworthy work:
-  * [sqlmini: Tiny sqlite3 clone in C](https://codeberg.org/oraqlle/sqlmini)
+  * [sqlmini](https://codeberg.org/oraqlle/sqlmini): Tiny sqlite3 clone in C
   * [gitgauge](https://github.com/Monash-FIT3170/2025W1-Commitment): Git analytics for marking coursework (Monash FIT3170 Project)
   * [kilo-c](https://codeberg.org/oraqlle/kilo-c): Implementation of antirez's kilo editor in C
   * [mdbook-godbolt](https://codeberg.org/oraqlle/mdbook-godbolt): Linking Godbolt and mdBook to enable Runable code snippets
-  * [Simple Voxel Engine using Python and ModernGL](https://codeberg.org/oraqlle/py-voxel-engine)
-  * [Mini Wolfenstein 3D clone using Python and ModernGL](https://codeberg.org/oraqlle/py-wolfenstein-3d)
-  * [clox: Bytecode Interpreter for Lox written in C](https://codeberg.org/oraqlle/clox)
-  * [jlox: Tree-Walking Interpreter for Lox Written in Java](https://codeberg.org/oraqlle/jlox)
-  * [Battle Area - Infinite: Unreal 5 BeatEmUp Game](https://github.com/oraqlle/beat-em-up-game)
+  * [Python Voxel Engine](https://codeberg.org/oraqlle/py-voxel-engine): Simple Voxel Engine using Python and ModernGL
+  * [Python Wolfenstein3D](https://codeberg.org/oraqlle/py-wolfenstein-3d): Wolfenstein3D clone built using Pygame and ModernGL
+  * [clox](https://codeberg.org/oraqlle/clox): Bytecode Interpreter for Lox written in C
+  * [jlox](https://codeberg.org/oraqlle/jlox): Tree-Walking Interpreter for Lox Written in Java
+  * [Battle Area Infinite](https://github.com/oraqlle/beat-em-up-game): BeatEmUp Game built using Unreal 5 and C++
   * Co-author of MDN's [HPC Training Book](https://monashdeepneuron.github.io/HPC-Training)
-  * [lispy: A simple interpreter for a lisp dialect in C](https://codeberg.org/oraqlle/lispy)
+  * [lispy](https://codeberg.org/oraqlle/lispy): A simple interpreter for a lisp dialect in C
  
 * Planned Future Work:
-  * [cxx-lox: Bytecode Interpreter for Lox written in C++](https://codeberg.org/oraqlle/cxx-lox)
+  * [cxx-lox](https://codeberg.org/oraqlle/cxx-lox): Bytecode Interpreter for Lox written in C++
  
 <details open>
   <summary>
@@ -55,7 +57,7 @@ Graduate Software engineer and enthusiast graphics programmer.
   * [C++ Standard Container Benchmarker](https://codeberg.org/oraqlle/cxx-container-testing)
   * [Sorting Algorthim Visualizer (broken build system)](https://codeberg.org/oraqlle/sorting-visualizer)
   * [Simple C Calculator](https://codeberg.org/oraqlle/c-calculator)
-  * [cortexlib: Collection of C++ bits](https://codeberg.org/oraqlle/cortexlib)
+  * [cortexlib](https://codeberg.org/oraqlle/cortexlib): Collection of C++ bits
   * [brainfuck implemented in C++](https://codeberg.org/oraqlle/brainfuck)
 
 </details>
@@ -66,7 +68,7 @@ Graduate Software engineer and enthusiast graphics programmer.
   </summary>
 
   * [Broken and Slow Implementation of Pong](https://github.com/oraqlle/pong-broken)
-  * [Crank: Game State Framework (slow)](https://github.com/oraqlle/crank)
+  * [Crank](https://github.com/oraqlle/crank): Game State Framework (slow)
   * [Terminal Breakout](https://github.com/oraqlle/breakout-broken)
 
 </details>
